@@ -15,6 +15,8 @@ Built as a 100-mark Python capstone project covering all five rubric phases: des
 | **Tests** | 189 automated `unittest` cases — all passing |
 | **Entry point** | `python main.py` |
 
+> **Submission PDF:** [`TaskPulse_Submission_Report.pdf`](TaskPulse_Submission_Report.pdf) — 21-page printable report. Body text and tables are plain black on white; only the charts carry colour.
+
 ---
 
 ## 1. What it does
@@ -213,6 +215,7 @@ Test cases, boundary values, error-handling matrix and manual checks: [`docs/tes
 
 | Document | Contents |
 |---|---|
+| [`TaskPulse_Submission_Report.pdf`](TaskPulse_Submission_Report.pdf) | Printable submission report: design, implementation, results, testing and evidence |
 | [`docs/phase1_design.md`](docs/phase1_design.md) | Problem statement, field dictionary, category/priority logic, storage design, architecture, user flow, expected output |
 | [`docs/test_plan.md`](docs/test_plan.md) | Test strategy, 40+ documented cases, exception matrix, manual test records |
 | [`docs/final_report.md`](docs/final_report.md) | Full project report: design, implementation, results, testing, limitations |
