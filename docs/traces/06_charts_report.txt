@@ -1,0 +1,40 @@
+==========================================================================
+  TASKPULSE v1.0.0  -  Task & Productivity Insights System
+  Data: C:\Users\Utkarsh\AppData\Local\Temp\taskpulse-traces-1_pisokf\tasks.json    Thu, 03 Dec 2026
+==========================================================================
+  52 tasks | 40 completed | 11 pending | 1 in progress | 5 overdue
+==========================================================================
+
+ TASKS                              ANALYSIS
+  1  Add task                        7  Productivity dashboard
+  2  View / search tasks             8  Generate charts & report
+  3  Update task                     9  Export CSV
+  4  Complete a task
+  5  Reopen a task                   DATA
+  6  Delete a task                   S  Seed demo data
+                                     R  Reset all data
+  0  Exit
+
+Select an option: 8
+
+-- GENERATE CHARTS & REPORT ------------------------------------------
+[OK] Generated 5 charts in reports.
+   - trend      reports\01_completion_trend.png
+   - category   reports\02_category_breakdown.png
+   - priority   reports\03_priority_status.png
+   - hours      reports\04_estimate_vs_actual.png
+   - dashboard  reports\05_dashboard.png
+[OK] Markdown report: reports\productivity_report.md
+
+
+ TASKS                              ANALYSIS
+  1  Add task                        7  Productivity dashboard
+  2  View / search tasks             8  Generate charts & report
+  3  Update task                     9  Export CSV
+  4  Complete a task
+  5  Reopen a task                   DATA
+  6  Delete a task                   S  Seed demo data
+                                     R  Reset all data
+  0  Exit
+
+Select an option: 0

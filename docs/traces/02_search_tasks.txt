@@ -1,0 +1,51 @@
+==========================================================================
+  TASKPULSE v1.0.0  -  Task & Productivity Insights System
+  Data: C:\Users\Utkarsh\AppData\Local\Temp\taskpulse-traces-1_pisokf\tasks.json    Thu, 03 Dec 2026
+==========================================================================
+  51 tasks | 39 completed | 10 pending | 2 in progress | 5 overdue
+==========================================================================
+
+ TASKS                              ANALYSIS
+  1  Add task                        7  Productivity dashboard
+  2  View / search tasks             8  Generate charts & report
+  3  Update task                     9  Export CSV
+  4  Complete a task
+  5  Reopen a task                   DATA
+  6  Delete a task                   S  Seed demo data
+                                     R  Reset all data
+  0  Exit
+
+Select an option: 2
+
+-- VIEW / SEARCH TASKS -----------------------------------------------
+Press Enter to skip any filter.
+Keyword (title, tag, description): python
+Category: 1) Study  2) Work  3) Personal  4) Health  5) Finance  6) Errands
+Choice (number or name, blank = any): 1
+Status: 1) Pending  2) In Progress  3) Completed
+Choice (number or name, blank = any):
+Priority: 1) High  2) Medium  3) Low
+Choice (number or name, blank = any):
+Overdue only? (y/N) [n]:
+Sort by: 1) priority  2) due  3) created  4) title  5) status
+Choice [1]:
+
+ID        Title                         Category  Priority  Status     Due         Est  Flags
+---------------------------------------------------------------------------------------------
+TSK-0002  Complete Python assignment 3  Study     High      Completed  2026-10-22    3  ON TIME
+TSK-0009  Solve 10 recursion problems   Study     High      Completed  2026-11-13    2  ON TIME
+
+Showing 2 of 51 task(s).
+
+
+ TASKS                              ANALYSIS
+  1  Add task                        7  Productivity dashboard
+  2  View / search tasks             8  Generate charts & report
+  3  Update task                     9  Export CSV
+  4  Complete a task
+  5  Reopen a task                   DATA
+  6  Delete a task                   S  Seed demo data
+                                     R  Reset all data
+  0  Exit
+
+Select an option: 0

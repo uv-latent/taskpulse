@@ -1,0 +1,34 @@
+==========================================================================
+  TASKPULSE v1.0.0  -  Task & Productivity Insights System
+  Data: C:\Users\Utkarsh\AppData\Local\Temp\taskpulse-traces-1_pisokf\tasks.json    Thu, 03 Dec 2026
+==========================================================================
+  52 tasks | 40 completed | 11 pending | 1 in progress | 5 overdue
+==========================================================================
+
+ TASKS                              ANALYSIS
+  1  Add task                        7  Productivity dashboard
+  2  View / search tasks             8  Generate charts & report
+  3  Update task                     9  Export CSV
+  4  Complete a task
+  5  Reopen a task                   DATA
+  6  Delete a task                   S  Seed demo data
+                                     R  Reset all data
+  0  Exit
+
+Select an option: 9
+
+-- EXPORT CSV --------------------------------------------------------
+[OK] CSV snapshot written to C:\Users\Utkarsh\AppData\Local\Temp\taskpulse-traces-1_pisokf\tasks_export.csv
+
+
+ TASKS                              ANALYSIS
+  1  Add task                        7  Productivity dashboard
+  2  View / search tasks             8  Generate charts & report
+  3  Update task                     9  Export CSV
+  4  Complete a task
+  5  Reopen a task                   DATA
+  6  Delete a task                   S  Seed demo data
+                                     R  Reset all data
+  0  Exit
+
+Select an option: 0

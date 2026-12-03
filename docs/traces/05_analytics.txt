@@ -1,0 +1,96 @@
+==========================================================================
+  TASKPULSE v1.0.0  -  Task & Productivity Insights System
+  Data: C:\Users\Utkarsh\AppData\Local\Temp\taskpulse-traces-1_pisokf\tasks.json    Thu, 03 Dec 2026
+==========================================================================
+  52 tasks | 40 completed | 11 pending | 1 in progress | 5 overdue
+==========================================================================
+
+ TASKS                              ANALYSIS
+  1  Add task                        7  Productivity dashboard
+  2  View / search tasks             8  Generate charts & report
+  3  Update task                     9  Export CSV
+  4  Complete a task
+  5  Reopen a task                   DATA
+  6  Delete a task                   S  Seed demo data
+                                     R  Reset all data
+  0  Exit
+
+Select an option: 7
+
+-- PRODUCTIVITY DASHBOARD --------------------------------------------
+PRODUCTIVITY OVERVIEW
+As of 03 Dec 2026  |  52 tasks tracked
+--------------------------------------------------------------------
+  Completed                    40/52  (77%)
+  Open tasks                   12  (11 pending, 1 in progress)
+  Overdue                      5
+  On-time completions          65%
+  Average delay                +0.5 day(s)
+  Avg. turnaround              8.1 day(s)
+  Effort (estimate / actual)   75.5 h / 61.2 h
+  Estimation variance          +4.2 h
+  Current streak               2 day(s)  (best 4)
+  Busiest weekday              Monday
+
+PRODUCTIVITY SCORE  71.8/100
+  window: last 28 days by due date  |  21/26 relevant tasks completed
+    Completion    81%  x 50%
+    Punctuality   67%  x 30%
+    Consistency   57%  x 20%
+
+INSIGHTS
+  - Solid progress: 77% completion rate — closing the remaining 12 open tasks would move you
+    into the top band.
+  - 5 task(s) are overdue; the oldest is 'Drop documents at office' at 6 day(s) past due.
+  - 65% of completed tasks met their due date, with an average completion delay of +0.5
+    day(s).
+  - Monday is your most productive day (9 completions in the recorded period).
+  - Health is your most reliable category: 6 of 7 tasks completed (86%).
+  - Estimation accuracy is good: actual hours differ from estimates by only +0.1 h on
+    average.
+  - Completion momentum is down 29% week over week (5 vs 7 tasks).
+  - You are on a 2-day completion streak (personal best: 4 days).
+  - 3 open task(s) are due in the next 7 days; your productivity score is 71.8/100.
+
+CATEGORY BREAKDOWN
+Category  Total  Done  Open  Late  Rate  Est h  Act h
+-----------------------------------------------------
+Study        16    13     3     0   81%   28.5   25.0
+Work         13    10     3     1   77%   26.0   18.5
+Personal      6     5     1     1   83%    5.0    4.5
+Health        7     6     1     1   86%    9.2    8.8
+Finance       4     3     1     1   75%    2.8    1.5
+Errands       6     3     3     1   50%    4.0    3.0
+
+WEEKLY TREND (last 8 weeks)
+Week of  Completed  Created  Net
+--------------------------------
+12 Oct           0        5   -5
+19 Oct           7        8   -1
+26 Oct           7        7    0
+02 Nov           6        6    0
+09 Nov           5        6   -1
+16 Nov           7        8   -1
+23 Nov           4        4    0
+30 Nov           4        7   -3
+
+DUE IN THE NEXT 7 DAYS
+ID        Title                             Category  Priority  Status   Due         Est  Flags
+-----------------------------------------------------------------------------------------------
+TSK-0048  Pick up prescription              Errands   High      Pending  2026-12-04  0.5  DUE IN 1d
+TSK-0024  Write unit tests for auth module  Work      Medium    Pending  2026-12-08    3
+TSK-0013  Practice aptitude questions       Study     Medium    Pending  2026-12-09    1
+TSK-0051  Prepare capstone demonstration    Study     High      Pending  2026-12-10    3
+
+
+ TASKS                              ANALYSIS
+  1  Add task                        7  Productivity dashboard
+  2  View / search tasks             8  Generate charts & report
+  3  Update task                     9  Export CSV
+  4  Complete a task
+  5  Reopen a task                   DATA
+  6  Delete a task                   S  Seed demo data
+                                     R  Reset all data
+  0  Exit
+
+Select an option: 0

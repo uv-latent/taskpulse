@@ -1,0 +1,57 @@
+==========================================================================
+  TASKPULSE v1.0.0  -  Task & Productivity Insights System
+  Data: C:\Users\Utkarsh\AppData\Local\Temp\taskpulse-traces-1_pisokf\tasks.json    Thu, 03 Dec 2026
+==========================================================================
+  50 tasks | 39 completed | 9 pending | 2 in progress | 5 overdue
+==========================================================================
+
+ TASKS                              ANALYSIS
+  1  Add task                        7  Productivity dashboard
+  2  View / search tasks             8  Generate charts & report
+  3  Update task                     9  Export CSV
+  4  Complete a task
+  5  Reopen a task                   DATA
+  6  Delete a task                   S  Seed demo data
+                                     R  Reset all data
+  0  Exit
+
+Select an option: 1
+
+-- ADD TASK ----------------------------------------------------------
+Title: Prepare capstone demonstration
+Description (optional): Walk the evaluator through the analytics dashboard and report
+Category: 1) Study  2) Work  3) Personal  4) Health  5) Finance  6) Errands
+Choice: 1
+Priority: 1) High  2) Medium  3) Low
+Choice: 1
+Due date (YYYY-MM-DD) [2026-12-10]:
+Estimated hours (0.25-24) [1.0]: 3
+Tags (comma separated, optional): demo, capstone
+[OK] Task TSK-0051 added.
+
+--------------------------------------------------------------------
+  TSK-0051  Prepare capstone demonstration
+--------------------------------------------------------------------
+  Category     Study
+  Priority     High (dynamic score 3)
+  Status       Pending
+  Due date     2026-12-10  (due in 7 day(s))
+  Estimated    3 h
+  Actual       -
+  Tags         demo, capstone
+  Created      2026-12-03 10:54:40
+  Description  Walk the evaluator through the analytics dashboard and report
+--------------------------------------------------------------------
+
+
+ TASKS                              ANALYSIS
+  1  Add task                        7  Productivity dashboard
+  2  View / search tasks             8  Generate charts & report
+  3  Update task                     9  Export CSV
+  4  Complete a task
+  5  Reopen a task                   DATA
+  6  Delete a task                   S  Seed demo data
+                                     R  Reset all data
+  0  Exit
+
+Select an option: 0

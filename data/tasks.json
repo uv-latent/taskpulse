@@ -1,0 +1,819 @@
+{
+  "meta": {
+    "version": 1,
+    "application": "TaskPulse",
+    "last_saved": "2026-12-03 10:54:57",
+    "task_count": 50,
+    "next_id": "TSK-0051"
+  },
+  "tasks": [
+    {
+      "id": "TSK-0001",
+      "title": "Revise linear algebra notes",
+      "description": "",
+      "category": "Study",
+      "priority": "High",
+      "status": "Completed",
+      "due_date": "2026-10-19",
+      "created_at": "2026-10-15 09:00:00",
+      "completed_at": "2026-10-19 18:30:00",
+      "estimated_hours": 2.0,
+      "actual_hours": 2.5,
+      "tags": [
+        "math",
+        "exam"
+      ]
+    },
+    {
+      "id": "TSK-0002",
+      "title": "Complete Python assignment 3",
+      "description": "Functions, file handling and exception handling exercises.",
+      "category": "Study",
+      "priority": "High",
+      "status": "Completed",
+      "due_date": "2026-10-22",
+      "created_at": "2026-10-14 09:00:00",
+      "completed_at": "2026-10-21 18:30:00",
+      "estimated_hours": 3.0,
+      "actual_hours": 2.5,
+      "tags": [
+        "python"
+      ]
+    },
+    {
+      "id": "TSK-0003",
+      "title": "Read Chapter 6 - Data Structures",
+      "description": "",
+      "category": "Study",
+      "priority": "Medium",
+      "status": "Completed",
+      "due_date": "2026-10-24",
+      "created_at": "2026-10-20 09:00:00",
+      "completed_at": "2026-10-25 18:30:00",
+      "estimated_hours": 1.5,
+      "actual_hours": 2.0,
+      "tags": [
+        "reading"
+      ]
+    },
+    {
+      "id": "TSK-0004",
+      "title": "Practice 20 SQL queries",
+      "description": "",
+      "category": "Study",
+      "priority": "Medium",
+      "status": "Completed",
+      "due_date": "2026-10-26",
+      "created_at": "2026-10-20 09:00:00",
+      "completed_at": "2026-10-26 18:30:00",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.0,
+      "tags": [
+        "sql",
+        "practice"
+      ]
+    },
+    {
+      "id": "TSK-0005",
+      "title": "Watch statistics lecture recording",
+      "description": "",
+      "category": "Study",
+      "priority": "Low",
+      "status": "Completed",
+      "due_date": "2026-10-29",
+      "created_at": "2026-10-20 09:00:00",
+      "completed_at": "2026-10-31 18:30:00",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.25,
+      "tags": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "TSK-0006",
+      "title": "Prepare for DBMS quiz",
+      "description": "Normalisation, joins and transaction isolation levels.",
+      "category": "Study",
+      "priority": "High",
+      "status": "Completed",
+      "due_date": "2026-11-02",
+      "created_at": "2026-10-23 09:00:00",
+      "completed_at": "2026-11-02 18:30:00",
+      "estimated_hours": 2.5,
+      "actual_hours": 3.0,
+      "tags": [
+        "dbms",
+        "quiz"
+      ]
+    },
+    {
+      "id": "TSK-0007",
+      "title": "Summarize ML research paper",
+      "description": "",
+      "category": "Study",
+      "priority": "Medium",
+      "status": "Completed",
+      "due_date": "2026-11-05",
+      "created_at": "2026-10-26 09:00:00",
+      "completed_at": "2026-11-08 18:30:00",
+      "estimated_hours": 2.0,
+      "actual_hours": 2.75,
+      "tags": [
+        "ml",
+        "reading"
+      ]
+    },
+    {
+      "id": "TSK-0008",
+      "title": "Build revision timetable",
+      "description": "",
+      "category": "Study",
+      "priority": "Low",
+      "status": "Completed",
+      "due_date": "2026-11-09",
+      "created_at": "2026-11-03 09:00:00",
+      "completed_at": "2026-11-09 18:30:00",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.5,
+      "tags": [
+        "planning"
+      ]
+    },
+    {
+      "id": "TSK-0009",
+      "title": "Solve 10 recursion problems",
+      "description": "",
+      "category": "Study",
+      "priority": "High",
+      "status": "Completed",
+      "due_date": "2026-11-13",
+      "created_at": "2026-11-10 09:00:00",
+      "completed_at": "2026-11-13 18:30:00",
+      "estimated_hours": 2.0,
+      "actual_hours": 1.75,
+      "tags": [
+        "python"
+      ]
+    },
+    {
+      "id": "TSK-0010",
+      "title": "Revise operating systems notes",
+      "description": "",
+      "category": "Study",
+      "priority": "Medium",
+      "status": "Completed",
+      "due_date": "2026-11-19",
+      "created_at": "2026-11-15 09:00:00",
+      "completed_at": "2026-11-21 18:30:00",
+      "estimated_hours": 2.0,
+      "actual_hours": 2.5,
+      "tags": [
+        "os",
+        "exam"
+      ]
+    },
+    {
+      "id": "TSK-0011",
+      "title": "Finish data visualization tutorial",
+      "description": "",
+      "category": "Study",
+      "priority": "Low",
+      "status": "Completed",
+      "due_date": "2026-11-24",
+      "created_at": "2026-11-20 09:00:00",
+      "completed_at": "2026-11-24 18:30:00",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.5,
+      "tags": [
+        "pandas"
+      ]
+    },
+    {
+      "id": "TSK-0012",
+      "title": "Write project synopsis draft",
+      "description": "Problem statement, scope and module breakdown for review.",
+      "category": "Study",
+      "priority": "High",
+      "status": "In Progress",
+      "due_date": "2026-12-06",
+      "created_at": "2026-11-29 09:00:00",
+      "completed_at": null,
+      "estimated_hours": 2.0,
+      "actual_hours": null,
+      "tags": [
+        "report"
+      ]
+    },
+    {
+      "id": "TSK-0013",
+      "title": "Practice aptitude questions",
+      "description": "",
+      "category": "Study",
+      "priority": "Medium",
+      "status": "Pending",
+      "due_date": "2026-12-09",
+      "created_at": "2026-12-03 09:00:00",
+      "completed_at": null,
+      "estimated_hours": 1.0,
+      "actual_hours": null,
+      "tags": [
+        "practice"
+      ]
+    },
+    {
+      "id": "TSK-0014",
+      "title": "Submit weekly project status report",
+      "description": "",
+      "category": "Work",
+      "priority": "High",
+      "status": "Completed",
+      "due_date": "2026-10-20",
+      "created_at": "2026-10-10 09:00:00",
+      "completed_at": "2026-10-20 18:30:00",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.0,
+      "tags": [
+        "report"
+      ]
+    },
+    {
+      "id": "TSK-0015",
+      "title": "Fix login page validation bug",
+      "description": "",
+      "category": "Work",
+      "priority": "High",
+      "status": "Completed",
+      "due_date": "2026-10-23",
+      "created_at": "2026-10-20 09:00:00",
+      "completed_at": "2026-10-24 18:30:00",
+      "estimated_hours": 2.0,
+      "actual_hours": 2.5,
+      "tags": [
+        "bug",
+        "frontend"
+      ]
+    },
+    {
+      "id": "TSK-0016",
+      "title": "Prepare client demo slides",
+      "description": "Focus on the analytics dashboard and export workflow.",
+      "category": "Work",
+      "priority": "High",
+      "status": "Completed",
+      "due_date": "2026-10-28",
+      "created_at": "2026-10-18 09:00:00",
+      "completed_at": "2026-10-26 18:30:00",
+      "estimated_hours": 3.0,
+      "actual_hours": 2.5,
+      "tags": [
+        "client",
+        "slides"
+      ]
+    },
+    {
+      "id": "TSK-0017",
+      "title": "Review pull request #42",
+      "description": "",
+      "category": "Work",
+      "priority": "Medium",
+      "status": "Completed",
+      "due_date": "2026-10-31",
+      "created_at": "2026-10-23 09:00:00",
+      "completed_at": "2026-10-31 18:30:00",
+      "estimated_hours": 1.0,
+      "actual_hours": 0.75,
+      "tags": [
+        "review"
+      ]
+    },
+    {
+      "id": "TSK-0018",
+      "title": "Update API documentation",
+      "description": "",
+      "category": "Work",
+      "priority": "Low",
+      "status": "Completed",
+      "due_date": "2026-11-04",
+      "created_at": "2026-10-29 09:00:00",
+      "completed_at": "2026-11-08 18:30:00",
+      "estimated_hours": 2.0,
+      "actual_hours": 3.0,
+      "tags": [
+        "docs"
+      ]
+    },
+    {
+      "id": "TSK-0019",
+      "title": "Refactor payment module",
+      "description": "Split the gateway adapter and add retry handling.",
+      "category": "Work",
+      "priority": "High",
+      "status": "Completed",
+      "due_date": "2026-11-08",
+      "created_at": "2026-10-30 09:00:00",
+      "completed_at": "2026-11-08 18:30:00",
+      "estimated_hours": 4.0,
+      "actual_hours": 4.5,
+      "tags": [
+        "backend"
+      ]
+    },
+    {
+      "id": "TSK-0020",
+      "title": "Plan sprint 12 backlog",
+      "description": "",
+      "category": "Work",
+      "priority": "Medium",
+      "status": "Completed",
+      "due_date": "2026-11-15",
+      "created_at": "2026-11-08 09:00:00",
+      "completed_at": "2026-11-14 18:30:00",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.25,
+      "tags": [
+        "planning"
+      ]
+    },
+    {
+      "id": "TSK-0021",
+      "title": "Reply to internship emails",
+      "description": "",
+      "category": "Work",
+      "priority": "Low",
+      "status": "Completed",
+      "due_date": "2026-11-21",
+      "created_at": "2026-11-13 09:00:00",
+      "completed_at": "2026-11-21 18:30:00",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.5,
+      "tags": [
+        "email"
+      ]
+    },
+    {
+      "id": "TSK-0022",
+      "title": "Deploy staging build",
+      "description": "",
+      "category": "Work",
+      "priority": "High",
+      "status": "Completed",
+      "due_date": "2026-11-28",
+      "created_at": "2026-11-20 09:00:00",
+      "completed_at": "2026-11-29 18:30:00",
+      "estimated_hours": 2.0,
+      "actual_hours": 2.0,
+      "tags": [
+        "devops"
+      ]
+    },
+    {
+      "id": "TSK-0023",
+      "title": "Fix invoice rounding issue",
+      "description": "Reproduce with the sample ledger, then patch the tax calculation.",
+      "category": "Work",
+      "priority": "High",
+      "status": "In Progress",
+      "due_date": "2026-12-01",
+      "created_at": "2026-11-22 09:00:00",
+      "completed_at": null,
+      "estimated_hours": 3.0,
+      "actual_hours": null,
+      "tags": [
+        "bug",
+        "finance"
+      ]
+    },
+    {
+      "id": "TSK-0024",
+      "title": "Write unit tests for auth module",
+      "description": "",
+      "category": "Work",
+      "priority": "Medium",
+      "status": "Pending",
+      "due_date": "2026-12-08",
+      "created_at": "2026-12-03 09:00:00",
+      "completed_at": null,
+      "estimated_hours": 3.0,
+      "actual_hours": null,
+      "tags": [
+        "testing"
+      ]
+    },
+    {
+      "id": "TSK-0025",
+      "title": "Renew library books",
+      "description": "",
+      "category": "Personal",
+      "priority": "Low",
+      "status": "Completed",
+      "due_date": "2026-10-25",
+      "created_at": "2026-10-17 09:00:00",
+      "completed_at": "2026-10-25 18:30:00",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.5,
+      "tags": [
+        "library"
+      ]
+    },
+    {
+      "id": "TSK-0026",
+      "title": "Plan weekend trip",
+      "description": "Compare two budget options and confirm transport.",
+      "category": "Personal",
+      "priority": "Medium",
+      "status": "Completed",
+      "due_date": "2026-11-03",
+      "created_at": "2026-10-30 09:00:00",
+      "completed_at": "2026-11-01 18:30:00",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.0,
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "TSK-0027",
+      "title": "Call insurance provider",
+      "description": "",
+      "category": "Personal",
+      "priority": "High",
+      "status": "Completed",
+      "due_date": "2026-11-11",
+      "created_at": "2026-11-04 09:00:00",
+      "completed_at": "2026-11-16 18:30:00",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.75,
+      "tags": [
+        "calls"
+      ]
+    },
+    {
+      "id": "TSK-0028",
+      "title": "Organize study desk",
+      "description": "",
+      "category": "Personal",
+      "priority": "Low",
+      "status": "Completed",
+      "due_date": "2026-11-17",
+      "created_at": "2026-11-10 09:00:00",
+      "completed_at": "2026-11-17 18:30:00",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.0,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "TSK-0029",
+      "title": "Buy groceries for the week",
+      "description": "",
+      "category": "Personal",
+      "priority": "Medium",
+      "status": "Completed",
+      "due_date": "2026-11-26",
+      "created_at": "2026-11-16 09:00:00",
+      "completed_at": "2026-11-26 18:30:00",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.25,
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "TSK-0030",
+      "title": "Back up laptop photos",
+      "description": "",
+      "category": "Personal",
+      "priority": "Low",
+      "status": "Pending",
+      "due_date": "2026-12-02",
+      "created_at": "2026-11-27 09:00:00",
+      "completed_at": null,
+      "estimated_hours": 1.0,
+      "actual_hours": null,
+      "tags": [
+        "backup"
+      ]
+    },
+    {
+      "id": "TSK-0031",
+      "title": "Morning run - 5 km",
+      "description": "",
+      "category": "Health",
+      "priority": "Medium",
+      "status": "Completed",
+      "due_date": "2026-10-21",
+      "created_at": "2026-10-14 09:00:00",
+      "completed_at": "2026-10-21 18:30:00",
+      "estimated_hours": 0.75,
+      "actual_hours": 0.75,
+      "tags": [
+        "fitness"
+      ]
+    },
+    {
+      "id": "TSK-0032",
+      "title": "Book dentist appointment",
+      "description": "",
+      "category": "Health",
+      "priority": "High",
+      "status": "Completed",
+      "due_date": "2026-10-27",
+      "created_at": "2026-10-24 09:00:00",
+      "completed_at": "2026-10-28 18:30:00",
+      "estimated_hours": 0.25,
+      "actual_hours": 0.25,
+      "tags": [
+        "appointment"
+      ]
+    },
+    {
+      "id": "TSK-0033",
+      "title": "Meal prep for three days",
+      "description": "",
+      "category": "Health",
+      "priority": "Medium",
+      "status": "Completed",
+      "due_date": "2026-11-06",
+      "created_at": "2026-10-29 09:00:00",
+      "completed_at": "2026-11-06 18:30:00",
+      "estimated_hours": 1.5,
+      "actual_hours": 2.0,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "TSK-0034",
+      "title": "Sleep before 11 pm for 5 days",
+      "description": "",
+      "category": "Health",
+      "priority": "Low",
+      "status": "Completed",
+      "due_date": "2026-11-14",
+      "created_at": "2026-11-06 09:00:00",
+      "completed_at": "2026-11-16 18:30:00",
+      "estimated_hours": 5.0,
+      "actual_hours": 4.5,
+      "tags": [
+        "sleep"
+      ]
+    },
+    {
+      "id": "TSK-0035",
+      "title": "Yoga session",
+      "description": "",
+      "category": "Health",
+      "priority": "Low",
+      "status": "Completed",
+      "due_date": "2026-11-22",
+      "created_at": "2026-11-12 09:00:00",
+      "completed_at": "2026-11-22 18:30:00",
+      "estimated_hours": 0.75,
+      "actual_hours": 0.75,
+      "tags": [
+        "fitness"
+      ]
+    },
+    {
+      "id": "TSK-0036",
+      "title": "Schedule eye check-up",
+      "description": "Prefer a Saturday morning slot.",
+      "category": "Health",
+      "priority": "Medium",
+      "status": "Pending",
+      "due_date": "2026-11-30",
+      "created_at": "2026-11-21 09:00:00",
+      "completed_at": null,
+      "estimated_hours": 0.5,
+      "actual_hours": null,
+      "tags": [
+        "appointment"
+      ]
+    },
+    {
+      "id": "TSK-0037",
+      "title": "Pay electricity bill",
+      "description": "",
+      "category": "Finance",
+      "priority": "High",
+      "status": "Completed",
+      "due_date": "2026-10-30",
+      "created_at": "2026-10-26 09:00:00",
+      "completed_at": "2026-10-30 18:30:00",
+      "estimated_hours": 0.25,
+      "actual_hours": 0.25,
+      "tags": [
+        "bills"
+      ]
+    },
+    {
+      "id": "TSK-0038",
+      "title": "Review monthly budget",
+      "description": "",
+      "category": "Finance",
+      "priority": "Medium",
+      "status": "Completed",
+      "due_date": "2026-11-10",
+      "created_at": "2026-11-01 09:00:00",
+      "completed_at": "2026-11-09 18:30:00",
+      "estimated_hours": 1.0,
+      "actual_hours": 0.75,
+      "tags": [
+        "budget"
+      ]
+    },
+    {
+      "id": "TSK-0039",
+      "title": "File tuition fee receipt",
+      "description": "",
+      "category": "Finance",
+      "priority": "Medium",
+      "status": "Completed",
+      "due_date": "2026-11-18",
+      "created_at": "2026-11-08 09:00:00",
+      "completed_at": "2026-11-21 18:30:00",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.5,
+      "tags": [
+        "documents"
+      ]
+    },
+    {
+      "id": "TSK-0040",
+      "title": "Compare broadband plans",
+      "description": "Check speed, data cap and installation fees.",
+      "category": "Finance",
+      "priority": "Low",
+      "status": "Pending",
+      "due_date": "2026-11-29",
+      "created_at": "2026-11-25 09:00:00",
+      "completed_at": null,
+      "estimated_hours": 1.0,
+      "actual_hours": null,
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "TSK-0041",
+      "title": "Collect parcel from courier",
+      "description": "",
+      "category": "Errands",
+      "priority": "Medium",
+      "status": "Completed",
+      "due_date": "2026-11-01",
+      "created_at": "2026-10-23 09:00:00",
+      "completed_at": "2026-11-02 18:30:00",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.5,
+      "tags": [
+        "pickup"
+      ]
+    },
+    {
+      "id": "TSK-0042",
+      "title": "Print lab manual",
+      "description": "",
+      "category": "Errands",
+      "priority": "Low",
+      "status": "Completed",
+      "due_date": "2026-11-12",
+      "created_at": "2026-11-02 09:00:00",
+      "completed_at": "2026-11-12 18:30:00",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.5,
+      "tags": [
+        "printing"
+      ]
+    },
+    {
+      "id": "TSK-0043",
+      "title": "Get ID card renewed",
+      "description": "",
+      "category": "Errands",
+      "priority": "High",
+      "status": "Completed",
+      "due_date": "2026-11-23",
+      "created_at": "2026-11-14 09:00:00",
+      "completed_at": "2026-11-25 18:30:00",
+      "estimated_hours": 1.5,
+      "actual_hours": 2.0,
+      "tags": [
+        "documents"
+      ]
+    },
+    {
+      "id": "TSK-0044",
+      "title": "Drop documents at office",
+      "description": "",
+      "category": "Errands",
+      "priority": "Medium",
+      "status": "Pending",
+      "due_date": "2026-11-27",
+      "created_at": "2026-11-20 09:00:00",
+      "completed_at": null,
+      "estimated_hours": 0.5,
+      "actual_hours": null,
+      "tags": [
+        "documents"
+      ]
+    },
+    {
+      "id": "TSK-0045",
+      "title": "Evening walk",
+      "description": "",
+      "category": "Health",
+      "priority": "Low",
+      "status": "Completed",
+      "due_date": "2026-12-01",
+      "created_at": "2026-11-22 09:00:00",
+      "completed_at": "2026-12-02 18:30:00",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.5,
+      "tags": [
+        "fitness"
+      ]
+    },
+    {
+      "id": "TSK-0046",
+      "title": "Revise class notes before quiz",
+      "description": "",
+      "category": "Study",
+      "priority": "High",
+      "status": "Completed",
+      "due_date": "2026-12-02",
+      "created_at": "2026-11-22 09:00:00",
+      "completed_at": "2026-12-02 18:30:00",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.25,
+      "tags": [
+        "revision"
+      ]
+    },
+    {
+      "id": "TSK-0047",
+      "title": "Send weekly status update",
+      "description": "",
+      "category": "Work",
+      "priority": "Medium",
+      "status": "Completed",
+      "due_date": "2026-12-03",
+      "created_at": "2026-11-30 09:00:00",
+      "completed_at": "2026-12-03 08:30:00",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.5,
+      "tags": [
+        "report"
+      ]
+    },
+    {
+      "id": "TSK-0048",
+      "title": "Pick up prescription",
+      "description": "",
+      "category": "Errands",
+      "priority": "High",
+      "status": "Pending",
+      "due_date": "2026-12-04",
+      "created_at": "2026-11-28 09:00:00",
+      "completed_at": null,
+      "estimated_hours": 0.5,
+      "actual_hours": null,
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "TSK-0049",
+      "title": "Return borrowed projector",
+      "description": "",
+      "category": "Errands",
+      "priority": "Medium",
+      "status": "Pending",
+      "due_date": "2026-12-11",
+      "created_at": "2026-12-03 09:00:00",
+      "completed_at": null,
+      "estimated_hours": 0.5,
+      "actual_hours": null,
+      "tags": [
+        "return"
+      ]
+    },
+    {
+      "id": "TSK-0050",
+      "title": "Prepare monthly progress review",
+      "description": "Summarise completed tasks and blockers for the mentor.",
+      "category": "Work",
+      "priority": "High",
+      "status": "Pending",
+      "due_date": "2026-12-14",
+      "created_at": "2026-12-03 09:00:00",
+      "completed_at": null,
+      "estimated_hours": 2.5,
+      "actual_hours": null,
+      "tags": [
+        "report"
+      ]
+    }
+  ]
+}
